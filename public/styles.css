@@ -1,0 +1,206 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #e8f7ff;
+    color: #003049;
+}
+
+header {
+    background: #0077b6;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 {
+    font-family: 'Playfair Display', serif;
+    color: #fff;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: url('fondo.jpg') center/cover no-repeat;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    backdrop-filter: brightness(0.8);
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin: 0;
+    text-shadow: 0 3px 6px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 20px;
+    text-shadow: 0 3px 6px rgba(0,0,0,0.5);
+}
+
+.hero button {
+    background: rgba(0, 119, 182, 0.85);
+    border: none;
+    padding: 12px 20px;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #00b4d8;
+}
+
+
+.menu {
+    padding: 40px 20px;
+    text-align: center;
+}
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+.item {
+    background: #caf0f8;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.reserv {
+    background: #90e0ef;
+    padding: 40px 20px;
+    text-align: center;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 350px;
+    margin: auto;
+    gap: 15px;
+}
+input, button {
+    padding: 10px;
+    font-size: 16px;
+}
+button {
+    margin: 5px;
+    background: #0077b6;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0077b6;
+    color: white;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 60px;
+    height: auto;
+}
+/* ====== CSS para carrusel de platillos con descripción y precio ====== */
+.carrusel {
+  overflow: hidden;
+  width: 100%;
+  margin-top: 30px;
+}
+
+.carrusel-track {
+  display: flex;
+  gap: 18px;
+  align-items: stretch;
+  animation: scroll 28s linear infinite;
+}
+
+/* tarjeta de platillo */
+.platillo {
+  min-width: 260px;
+  max-width: 280px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  white-space: normal;
+}
+
+/* título, descripción y precio */
+.plat-titulo {
+  font-weight: 700;
+  font-size: 18px;
+  color: #003049;
+  margin-bottom: 8px;
+}
+
+.plat-desc {
+  font-size: 14px;
+  color: #005f73;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.plat-precio {
+  align-self: flex-end;
+  background: #0077b6;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* hover ligero */
+.platillo:hover {
+  transform: translateY(-6px);
+  transition: transform .18s ease;
+}
+
+/* animación infinita */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* pausa al pasar el mouse */
+.carrusel-track:hover {
+  animation-play-state: paused;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .platillo { min-width: 220px; max-width: 240px; }
+  .carrusel-track { gap: 14px; animation: scroll 30s linear infinite; }
+}
+@media (max-width: 560px) {
+  .platillo { min-width: 180px; max-width: 200px; padding: 12px; }
+  .plat-titulo { font-size: 16px; }
+  .plat-desc { font-size: 13px; }
+  .plat-precio { font-size: 13px; padding: 5px 8px; }
+}

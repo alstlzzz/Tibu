@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante de Mariscos</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="/logo.png" alt="Logo TibuFood">
+        <h1>TibuFood</h1>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="/reservaciones">Reservación</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="inicio" class="hero">
+    <h2>El mejor sabor del mar</h2>
+    <p>No somos los unicos, pero si los mejores.</p>
+    <button onclick="document.getElementById('reservacion').scrollIntoView({behavior: 'smooth'})">
+        Reservar Ahora
+    </button>
+</section>
+
+<!-- ====== CARRUSEL SIN IMÁGENES (NOMBRE + DESCRIPCIÓN + PRECIO) ====== -->
+<section class="menu" id="menu">
+  <h2>Menú Destacado</h2>
+
+  <div class="carrusel">
+    <div class="carrusel-track">
+      <!-- PRIMER BLOQUE (10 items) -->
+      <div class="platillo">
+        <div class="plat-titulo">Camarones al mojo</div>
+        <div class="plat-desc">Camarones salteados en mantequilla, ajo y limón.</div>
+        <div class="plat-precio">$220</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Pulpo a la parrilla</div>
+        <div class="plat-desc">Pulpo tierno flameado con aceite de hierbas.</div>
+        <div class="plat-precio">$320</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Ceviche de camarón</div>
+        <div class="plat-desc">Marinado en limón, cebolla morada y cilantro.</div>
+        <div class="plat-precio">$180</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Filete empanizado</div>
+        <div class="plat-desc">Filete de pescado crujiente con ensalada fresca.</div>
+        <div class="plat-precio">$240</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Tostadas de atún</div>
+        <div class="plat-desc">Atún marinado con toques cítricos y chips crujientes.</div>
+        <div class="plat-precio">$150</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Cóctel de camarón</div>
+        <div class="plat-desc">Servido en copa con salsa especial y aguacate.</div>
+        <div class="plat-precio">$170</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Aguachile verde</div>
+        <div class="plat-desc">Camarones en salsa verde, jalapeño y pepino.</div>
+        <div class="plat-precio">$190</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Pescado zarandeado</div>
+        <div class="plat-desc">Pescado al carbón con adobo especial de la casa.</div>
+        <div class="plat-precio">$280</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Tacos de marlin</div>
+        <div class="plat-desc">Marlin ahumado con salsa tatemada y cebolla.</div>
+        <div class="plat-precio">$120</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Sopa de mariscos</div>
+        <div class="plat-desc">Caldo robusto con camarón, pescado y mejillones.</div>
+        <div class="plat-precio">$200</div>
+      </div>
+
+      <!-- DUPLICADO PARA EFECTO INFINITO -->
+      <div class="platillo">
+        <div class="plat-titulo">Camarones al mojo</div>
+        <div class="plat-desc">Camarones salteados en mantequilla, ajo y limón.</div>
+        <div class="plat-precio">$220</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Pulpo a la parrilla</div>
+        <div class="plat-desc">Pulpo tierno flameado con aceite de hierbas.</div>
+        <div class="plat-precio">$320</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Ceviche de camarón</div>
+        <div class="plat-desc">Marinado en limón, cebolla morada y cilantro.</div>
+        <div class="plat-precio">$180</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Filete empanizado</div>
+        <div class="plat-desc">Filete de pescado crujiente con ensalada fresca.</div>
+        <div class="plat-precio">$240</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Tostadas de atún</div>
+        <div class="plat-desc">Atún marinado con toques cítricos y chips crujientes.</div>
+        <div class="plat-precio">$150</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Cóctel de camarón</div>
+        <div class="plat-desc">Servido en copa con salsa especial y aguacate.</div>
+        <div class="plat-precio">$170</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Aguachile verde</div>
+        <div class="plat-desc">Camarones en salsa verde, jalapeño y pepino.</div>
+        <div class="plat-precio">$190</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Pescado zarandeado</div>
+        <div class="plat-desc">Pescado al carbón con adobo especial de la casa.</div>
+        <div class="plat-precio">$280</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Tacos de marlin</div>
+        <div class="plat-desc">Marlin ahumado con salsa tatemada y cebolla.</div>
+        <div class="plat-precio">$120</div>
+      </div>
+
+      <div class="platillo">
+        <div class="plat-titulo">Sopa de mariscos</div>
+        <div class="plat-desc">Caldo robusto con camarón, pescado y mejillones.</div>
+        <div class="plat-precio">$200</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="reservacion" class="reserv">
+    <h2>Haz tu Reservación</h2>
+<form action="/reservar" method="POST" id="formReservacion">
+    <input type="text" name="name" id="name" placeholder="Tu nombre" required>
+    <input type="number" name="people" id="people" placeholder="Número de personas" required>
+    <input type="date" name="date" id="date" required>
+    <input type="time" name="time" id="time" required>
+    <button type="submit">Reservar</button>
+</form>
+
+
+<button onclick="window.location.href='/reservaciones'" class="btn-ver">
+    Ver reservaciones
+</button>
+
+<div id="mensaje"></div>
+
+</section>
+
+<footer><p>Axel Ameth Espinosa Niño</p></footer>
+
+<script src="/script.js"></script>
+</body>
+</html>
